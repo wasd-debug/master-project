@@ -1,0 +1,35 @@
+{
+  "total_input": 2842880,
+  "target_class": "T1498",
+  "cap_ratio": 0.6,
+  "cnt_split_target_input": {
+    "train": 2032085,
+    "val": 254892,
+    "test": 247019
+  },
+  "cnt_split_other_input": {
+    "train": 247095,
+    "val": 30921,
+    "test": 30868
+  },
+  "keep_quota": {
+    "train": 370642,
+    "val": 46381,
+    "test": 46301
+  },
+  "keep_prob": {
+    "train": 0.18239492934596732,
+    "val": 0.181963341336723,
+    "test": 0.18743902290916892
+  },
+  "kept_split_target": {
+    "train": 369937,
+    "val": 46381,
+    "test": 46257
+  },
+  "kept_split_other": {
+    "train": 247095,
+    "val": 30921,
+    "test": 30868
+  }
+}

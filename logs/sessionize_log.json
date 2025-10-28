@@ -1,0 +1,7 @@
+{
+  "mode": "5tuple",
+  "files_processed": 10,
+  "rows_total": 63195145,
+  "idle_timeout_sec": 900,
+  "undirected": true
+}

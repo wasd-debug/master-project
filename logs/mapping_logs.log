@@ -1,0 +1,305 @@
+2025-10-20 15:36:41,120 INFO 2025-10-20 15:36:41.120472 - Started
+2025-10-20 15:36:41,128 INFO Processing row group 1/66
+2025-10-20 15:36:45,412 INFO Row group 1: 1048576 events before filtering
+2025-10-20 15:36:46,731 INFO Row group 1: Found 1048576 BENIGN events to skip
+2025-10-20 15:36:47,046 INFO Row group 1: 0 events after filtering out BENIGN
+2025-10-20 15:36:47,972 INFO Processing row group 2/66
+2025-10-20 15:36:52,184 INFO Row group 2: 1048576 events before filtering
+2025-10-20 15:36:53,528 INFO Row group 2: Found 1048576 BENIGN events to skip
+2025-10-20 15:36:53,844 INFO Row group 2: 0 events after filtering out BENIGN
+2025-10-20 15:36:54,763 INFO Processing row group 3/66
+2025-10-20 15:36:58,939 INFO Row group 3: 1048576 events before filtering
+2025-10-20 15:37:00,250 INFO Row group 3: Found 1048576 BENIGN events to skip
+2025-10-20 15:37:00,575 INFO Row group 3: 0 events after filtering out BENIGN
+2025-10-20 15:37:01,507 INFO Processing row group 4/66
+2025-10-20 15:37:05,665 INFO Row group 4: 1048576 events before filtering
+2025-10-20 15:37:06,974 INFO Row group 4: Found 1048576 BENIGN events to skip
+2025-10-20 15:37:07,297 INFO Row group 4: 0 events after filtering out BENIGN
+2025-10-20 15:37:08,225 INFO Processing row group 5/66
+2025-10-20 15:37:12,449 INFO Row group 5: 1048576 events before filtering
+2025-10-20 15:37:13,783 INFO Row group 5: Found 1048576 BENIGN events to skip
+2025-10-20 15:37:14,101 INFO Row group 5: 0 events after filtering out BENIGN
+2025-10-20 15:37:15,033 INFO Processing row group 6/66
+2025-10-20 15:37:19,246 INFO Row group 6: 1048576 events before filtering
+2025-10-20 15:37:20,596 INFO Row group 6: Found 914102 BENIGN events to skip
+2025-10-20 15:37:20,880 INFO Row group 6: 134474 events after filtering out BENIGN
+2025-10-20 15:37:28,555 INFO Processed 100000 events - Mapped: 0, Unknown: 100000
+2025-10-20 15:37:30,718 INFO Processing row group 7/66
+2025-10-20 15:37:34,741 INFO Row group 7: 19915 events before filtering
+2025-10-20 15:37:34,770 INFO Row group 7: Found 11206 BENIGN events to skip
+2025-10-20 15:37:34,776 INFO Row group 7: 8709 events after filtering out BENIGN
+2025-10-20 15:37:37,344 INFO Processing row group 8/66
+2025-10-20 15:37:40,987 INFO Row group 8: 1048576 events before filtering
+2025-10-20 15:37:42,409 INFO Row group 8: Found 943056 BENIGN events to skip
+2025-10-20 15:37:42,706 INFO Row group 8: 105520 events after filtering out BENIGN
+2025-10-20 15:37:50,888 INFO Processed 200000 events - Mapped: 0, Unknown: 200000
+2025-10-20 15:37:56,519 INFO Processing row group 9/66
+2025-10-20 15:38:00,241 INFO Row group 9: 1048576 events before filtering
+2025-10-20 15:38:01,543 INFO Row group 9: Found 1048576 BENIGN events to skip
+2025-10-20 15:38:01,858 INFO Row group 9: 0 events after filtering out BENIGN
+2025-10-20 15:38:02,652 INFO Processing row group 10/66
+2025-10-20 15:38:06,321 INFO Row group 10: 1048576 events before filtering
+2025-10-20 15:38:07,624 INFO Row group 10: Found 1048576 BENIGN events to skip
+2025-10-20 15:38:07,944 INFO Row group 10: 0 events after filtering out BENIGN
+2025-10-20 15:38:08,732 INFO Processing row group 11/66
+2025-10-20 15:38:12,391 INFO Row group 11: 1048576 events before filtering
+2025-10-20 15:38:13,711 INFO Row group 11: Found 1048576 BENIGN events to skip
+2025-10-20 15:38:14,029 INFO Row group 11: 0 events after filtering out BENIGN
+2025-10-20 15:38:14,819 INFO Processing row group 12/66
+2025-10-20 15:38:18,504 INFO Row group 12: 1048576 events before filtering
+2025-10-20 15:38:19,815 INFO Row group 12: Found 1048576 BENIGN events to skip
+2025-10-20 15:38:20,137 INFO Row group 12: 0 events after filtering out BENIGN
+2025-10-20 15:38:20,923 INFO Processing row group 13/66
+2025-10-20 15:38:24,700 INFO Row group 13: 1048576 events before filtering
+2025-10-20 15:38:26,185 INFO Row group 13: Found 284901 BENIGN events to skip
+2025-10-20 15:38:26,448 INFO Row group 13: 763675 events after filtering out BENIGN
+2025-10-20 15:38:31,640 INFO Processed 300000 events - Mapped: 0, Unknown: 300000
+2025-10-20 15:38:36,292 INFO Processed 400000 events - Mapped: 0, Unknown: 400000
+2025-10-20 15:38:40,978 INFO Processed 500000 events - Mapped: 0, Unknown: 500000
+2025-10-20 15:38:45,653 INFO Processed 600000 events - Mapped: 0, Unknown: 600000
+2025-10-20 15:38:50,298 INFO Processed 700000 events - Mapped: 0, Unknown: 700000
+2025-10-20 15:38:54,975 INFO Processed 800000 events - Mapped: 0, Unknown: 800000
+2025-10-20 15:38:59,606 INFO Processed 900000 events - Mapped: 0, Unknown: 900000
+2025-10-20 15:39:04,298 INFO Processed 1000000 events - Mapped: 0, Unknown: 1000000
+2025-10-20 15:39:05,822 INFO Processing row group 14/66
+2025-10-20 15:39:09,403 INFO Row group 14: 1048576 events before filtering
+2025-10-20 15:39:10,891 INFO Row group 14: Found 9005 BENIGN events to skip
+2025-10-20 15:39:11,150 INFO Row group 14: 1039571 events after filtering out BENIGN
+2025-10-20 15:39:18,566 INFO Processed 1100000 events - Mapped: 0, Unknown: 1100000
+2025-10-20 15:39:23,220 INFO Processed 1200000 events - Mapped: 0, Unknown: 1200000
+2025-10-20 15:39:27,927 INFO Processed 1300000 events - Mapped: 0, Unknown: 1300000
+2025-10-20 15:39:32,571 INFO Processed 1400000 events - Mapped: 0, Unknown: 1400000
+2025-10-20 15:39:37,236 INFO Processed 1500000 events - Mapped: 0, Unknown: 1500000
+2025-10-20 15:39:41,921 INFO Processed 1600000 events - Mapped: 0, Unknown: 1600000
+2025-10-20 15:39:46,623 INFO Processed 1700000 events - Mapped: 0, Unknown: 1700000
+2025-10-20 15:39:51,280 INFO Processed 1800000 events - Mapped: 0, Unknown: 1800000
+2025-10-20 15:39:55,922 INFO Processed 1900000 events - Mapped: 0, Unknown: 1900000
+2025-10-20 15:40:00,583 INFO Processed 2000000 events - Mapped: 0, Unknown: 2000000
+2025-10-20 15:40:04,298 INFO Processing row group 15/66
+2025-10-20 15:40:07,768 INFO Row group 15: 50234 events before filtering
+2025-10-20 15:40:07,831 INFO Row group 15: Found 50234 BENIGN events to skip
+2025-10-20 15:40:07,846 INFO Row group 15: 0 events after filtering out BENIGN
+2025-10-20 15:40:08,655 INFO Processing row group 16/66
+2025-10-20 15:40:12,601 INFO Row group 16: 1048576 events before filtering
+2025-10-20 15:40:13,938 INFO Row group 16: Found 1048576 BENIGN events to skip
+2025-10-20 15:40:14,254 INFO Row group 16: 0 events after filtering out BENIGN
+2025-10-20 15:40:15,137 INFO Processing row group 17/66
+2025-10-20 15:40:18,990 INFO Row group 17: 1048576 events before filtering
+2025-10-20 15:40:20,318 INFO Row group 17: Found 1048576 BENIGN events to skip
+2025-10-20 15:40:20,627 INFO Row group 17: 0 events after filtering out BENIGN
+2025-10-20 15:40:21,494 INFO Processing row group 18/66
+2025-10-20 15:40:25,402 INFO Row group 18: 1048576 events before filtering
+2025-10-20 15:40:26,714 INFO Row group 18: Found 1048576 BENIGN events to skip
+2025-10-20 15:40:27,021 INFO Row group 18: 0 events after filtering out BENIGN
+2025-10-20 15:40:27,896 INFO Processing row group 19/66
+2025-10-20 15:40:31,821 INFO Row group 19: 1048576 events before filtering
+2025-10-20 15:40:33,138 INFO Row group 19: Found 1048576 BENIGN events to skip
+2025-10-20 15:40:33,454 INFO Row group 19: 0 events after filtering out BENIGN
+2025-10-20 15:40:34,332 INFO Processing row group 20/66
+2025-10-20 15:40:38,242 INFO Row group 20: 1048576 events before filtering
+2025-10-20 15:40:39,569 INFO Row group 20: Found 1048576 BENIGN events to skip
+2025-10-20 15:40:39,881 INFO Row group 20: 0 events after filtering out BENIGN
+2025-10-20 15:40:40,754 INFO Processing row group 21/66
+2025-10-20 15:40:44,572 INFO Row group 21: 733601 events before filtering
+2025-10-20 15:40:45,517 INFO Row group 21: Found 733371 BENIGN events to skip
+2025-10-20 15:40:45,712 INFO Row group 21: 230 events after filtering out BENIGN
+2025-10-20 15:40:47,660 INFO Processing row group 22/66
+2025-10-20 15:40:51,850 INFO Row group 22: 1048576 events before filtering
+2025-10-20 15:40:53,170 INFO Row group 22: Found 1048364 BENIGN events to skip
+2025-10-20 15:40:53,452 INFO Row group 22: 212 events after filtering out BENIGN
+2025-10-20 15:40:55,600 INFO Processing row group 23/66
+2025-10-20 15:41:00,698 INFO Row group 23: 1048576 events before filtering
+2025-10-20 15:41:02,679 INFO Row group 23: Found 1048576 BENIGN events to skip
+2025-10-20 15:41:03,176 INFO Row group 23: 0 events after filtering out BENIGN
+2025-10-20 15:41:04,755 INFO Processing row group 24/66
+2025-10-20 15:41:12,934 INFO Row group 24: 1048576 events before filtering
+2025-10-20 15:41:16,533 INFO Row group 24: Found 1048576 BENIGN events to skip
+2025-10-20 15:41:17,152 INFO Row group 24: 0 events after filtering out BENIGN
+2025-10-20 15:41:19,177 INFO Processing row group 25/66
+2025-10-20 15:41:25,538 INFO Row group 25: 1048576 events before filtering
+2025-10-20 15:41:26,908 INFO Row group 25: Found 1048576 BENIGN events to skip
+2025-10-20 15:41:27,241 INFO Row group 25: 0 events after filtering out BENIGN
+2025-10-20 15:41:28,255 INFO Processing row group 26/66
+2025-10-20 15:41:32,764 INFO Row group 26: 1048576 events before filtering
+2025-10-20 15:41:34,132 INFO Row group 26: Found 1048576 BENIGN events to skip
+2025-10-20 15:41:34,479 INFO Row group 26: 0 events after filtering out BENIGN
+2025-10-20 15:41:35,433 INFO Processing row group 27/66
+2025-10-20 15:41:40,133 INFO Row group 27: 1048576 events before filtering
+2025-10-20 15:41:41,645 INFO Row group 27: Found 1048576 BENIGN events to skip
+2025-10-20 15:41:41,970 INFO Row group 27: 0 events after filtering out BENIGN
+2025-10-20 15:41:43,026 INFO Processing row group 28/66
+2025-10-20 15:41:48,129 INFO Row group 28: 259945 events before filtering
+2025-10-20 15:41:48,514 INFO Row group 28: Found 220310 BENIGN events to skip
+2025-10-20 15:41:48,590 INFO Row group 28: 39635 events after filtering out BENIGN
+2025-10-20 15:41:56,204 INFO Processing row group 29/66
+2025-10-20 15:42:00,181 INFO Row group 29: 1048576 events before filtering
+2025-10-20 15:42:01,663 INFO Row group 29: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:01,996 INFO Row group 29: 0 events after filtering out BENIGN
+2025-10-20 15:42:02,769 INFO Processing row group 30/66
+2025-10-20 15:42:06,526 INFO Row group 30: 1048576 events before filtering
+2025-10-20 15:42:07,886 INFO Row group 30: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:08,224 INFO Row group 30: 0 events after filtering out BENIGN
+2025-10-20 15:42:08,997 INFO Processing row group 31/66
+2025-10-20 15:42:12,735 INFO Row group 31: 1048576 events before filtering
+2025-10-20 15:42:14,127 INFO Row group 31: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:14,455 INFO Row group 31: 0 events after filtering out BENIGN
+2025-10-20 15:42:15,265 INFO Processing row group 32/66
+2025-10-20 15:42:18,974 INFO Row group 32: 1048576 events before filtering
+2025-10-20 15:42:20,411 INFO Row group 32: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:20,749 INFO Row group 32: 0 events after filtering out BENIGN
+2025-10-20 15:42:21,529 INFO Processing row group 33/66
+2025-10-20 15:42:25,349 INFO Row group 33: 1048576 events before filtering
+2025-10-20 15:42:26,763 INFO Row group 33: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:27,091 INFO Row group 33: 0 events after filtering out BENIGN
+2025-10-20 15:42:27,883 INFO Processing row group 34/66
+2025-10-20 15:42:31,378 INFO Row group 34: 167222 events before filtering
+2025-10-20 15:42:31,604 INFO Row group 34: Found 129591 BENIGN events to skip
+2025-10-20 15:42:31,652 INFO Row group 34: 37631 events after filtering out BENIGN
+2025-10-20 15:42:33,986 INFO Processed 2100000 events - Mapped: 0, Unknown: 2100000
+2025-10-20 15:42:36,191 INFO Processing row group 35/66
+2025-10-20 15:42:40,289 INFO Row group 35: 1048576 events before filtering
+2025-10-20 15:42:41,654 INFO Row group 35: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:41,987 INFO Row group 35: 0 events after filtering out BENIGN
+2025-10-20 15:42:42,888 INFO Processing row group 36/66
+2025-10-20 15:42:47,051 INFO Row group 36: 1048576 events before filtering
+2025-10-20 15:42:48,476 INFO Row group 36: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:48,820 INFO Row group 36: 0 events after filtering out BENIGN
+2025-10-20 15:42:49,701 INFO Processing row group 37/66
+2025-10-20 15:42:53,740 INFO Row group 37: 1048576 events before filtering
+2025-10-20 15:42:55,070 INFO Row group 37: Found 1048576 BENIGN events to skip
+2025-10-20 15:42:55,384 INFO Row group 37: 0 events after filtering out BENIGN
+2025-10-20 15:42:56,246 INFO Processing row group 38/66
+2025-10-20 15:43:00,240 INFO Row group 38: 1048576 events before filtering
+2025-10-20 15:43:01,554 INFO Row group 38: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:01,871 INFO Row group 38: 0 events after filtering out BENIGN
+2025-10-20 15:43:02,743 INFO Processing row group 39/66
+2025-10-20 15:43:06,699 INFO Row group 39: 1048576 events before filtering
+2025-10-20 15:43:08,023 INFO Row group 39: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:08,337 INFO Row group 39: 0 events after filtering out BENIGN
+2025-10-20 15:43:09,193 INFO Processing row group 40/66
+2025-10-20 15:43:13,085 INFO Row group 40: 828273 events before filtering
+2025-10-20 15:43:14,121 INFO Row group 40: Found 828065 BENIGN events to skip
+2025-10-20 15:43:14,344 INFO Row group 40: 208 events after filtering out BENIGN
+2025-10-20 15:43:16,303 INFO Processing row group 41/66
+2025-10-20 15:43:20,178 INFO Row group 41: 1048576 events before filtering
+2025-10-20 15:43:21,493 INFO Row group 41: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:21,810 INFO Row group 41: 0 events after filtering out BENIGN
+2025-10-20 15:43:22,655 INFO Processing row group 42/66
+2025-10-20 15:43:26,631 INFO Row group 42: 1048576 events before filtering
+2025-10-20 15:43:27,940 INFO Row group 42: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:28,266 INFO Row group 42: 0 events after filtering out BENIGN
+2025-10-20 15:43:29,103 INFO Processing row group 43/66
+2025-10-20 15:43:33,007 INFO Row group 43: 1048576 events before filtering
+2025-10-20 15:43:34,328 INFO Row group 43: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:34,642 INFO Row group 43: 0 events after filtering out BENIGN
+2025-10-20 15:43:35,476 INFO Processing row group 44/66
+2025-10-20 15:43:39,358 INFO Row group 44: 1048576 events before filtering
+2025-10-20 15:43:40,674 INFO Row group 44: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:40,990 INFO Row group 44: 0 events after filtering out BENIGN
+2025-10-20 15:43:41,828 INFO Processing row group 45/66
+2025-10-20 15:43:45,687 INFO Row group 45: 1048576 events before filtering
+2025-10-20 15:43:47,016 INFO Row group 45: Found 1048576 BENIGN events to skip
+2025-10-20 15:43:47,327 INFO Row group 45: 0 events after filtering out BENIGN
+2025-10-20 15:43:48,162 INFO Processing row group 46/66
+2025-10-20 15:43:52,014 INFO Row group 46: 811822 events before filtering
+2025-10-20 15:43:53,235 INFO Row group 46: Found 521617 BENIGN events to skip
+2025-10-20 15:43:53,465 INFO Row group 46: 290205 events after filtering out BENIGN
+2025-10-20 15:44:00,138 INFO Processed 2200000 events - Mapped: 70055, Unknown: 2129945
+2025-10-20 15:44:06,501 INFO Processed 2300000 events - Mapped: 170055, Unknown: 2129945
+2025-10-20 15:44:12,841 INFO Processed 2400000 events - Mapped: 270055, Unknown: 2129945
+2025-10-20 15:44:14,543 INFO Processing row group 47/66
+2025-10-20 15:44:18,240 INFO Row group 47: 1048576 events before filtering
+2025-10-20 15:44:19,598 INFO Row group 47: Found 954349 BENIGN events to skip
+2025-10-20 15:44:19,886 INFO Row group 47: 94227 events after filtering out BENIGN
+2025-10-20 15:44:26,893 INFO Processed 2500000 events - Mapped: 290125, Unknown: 2209875
+2025-10-20 15:44:27,986 INFO Processing row group 48/66
+2025-10-20 15:44:31,715 INFO Row group 48: 1048576 events before filtering
+2025-10-20 15:44:33,039 INFO Row group 48: Found 1048576 BENIGN events to skip
+2025-10-20 15:44:33,353 INFO Row group 48: 0 events after filtering out BENIGN
+2025-10-20 15:44:34,140 INFO Processing row group 49/66
+2025-10-20 15:44:37,834 INFO Row group 49: 1048576 events before filtering
+2025-10-20 15:44:39,159 INFO Row group 49: Found 1048576 BENIGN events to skip
+2025-10-20 15:44:39,476 INFO Row group 49: 0 events after filtering out BENIGN
+2025-10-20 15:44:40,264 INFO Processing row group 50/66
+2025-10-20 15:44:43,961 INFO Row group 50: 1048576 events before filtering
+2025-10-20 15:44:45,287 INFO Row group 50: Found 1048576 BENIGN events to skip
+2025-10-20 15:44:45,602 INFO Row group 50: 0 events after filtering out BENIGN
+2025-10-20 15:44:46,387 INFO Processing row group 51/66
+2025-10-20 15:44:50,093 INFO Row group 51: 1048576 events before filtering
+2025-10-20 15:44:51,426 INFO Row group 51: Found 1048576 BENIGN events to skip
+2025-10-20 15:44:51,742 INFO Row group 51: 0 events after filtering out BENIGN
+2025-10-20 15:44:52,530 INFO Processing row group 52/66
+2025-10-20 15:44:56,136 INFO Row group 52: 655470 events before filtering
+2025-10-20 15:44:57,155 INFO Row group 52: Found 462146 BENIGN events to skip
+2025-10-20 15:44:57,356 INFO Row group 52: 193324 events after filtering out BENIGN
+2025-10-20 15:45:08,850 INFO Processed 2600000 events - Mapped: 290125, Unknown: 2309875
+2025-10-20 15:45:20,074 INFO Processed 2700000 events - Mapped: 290125, Unknown: 2409875
+2025-10-20 15:45:21,225 INFO Processing row group 53/66
+2025-10-20 15:45:25,221 INFO Row group 53: 1048576 events before filtering
+2025-10-20 15:45:26,536 INFO Row group 53: Found 1048576 BENIGN events to skip
+2025-10-20 15:45:26,856 INFO Row group 53: 0 events after filtering out BENIGN
+2025-10-20 15:45:27,723 INFO Processing row group 54/66
+2025-10-20 15:45:31,691 INFO Row group 54: 1048576 events before filtering
+2025-10-20 15:45:33,005 INFO Row group 54: Found 1048576 BENIGN events to skip
+2025-10-20 15:45:33,331 INFO Row group 54: 0 events after filtering out BENIGN
+2025-10-20 15:45:34,190 INFO Processing row group 55/66
+2025-10-20 15:45:38,145 INFO Row group 55: 1048576 events before filtering
+2025-10-20 15:45:39,463 INFO Row group 55: Found 1048576 BENIGN events to skip
+2025-10-20 15:45:39,778 INFO Row group 55: 0 events after filtering out BENIGN
+2025-10-20 15:45:40,637 INFO Processing row group 56/66
+2025-10-20 15:45:44,596 INFO Row group 56: 1048576 events before filtering
+2025-10-20 15:45:45,933 INFO Row group 56: Found 1048576 BENIGN events to skip
+2025-10-20 15:45:46,252 INFO Row group 56: 0 events after filtering out BENIGN
+2025-10-20 15:45:47,108 INFO Processing row group 57/66
+2025-10-20 15:45:51,057 INFO Row group 57: 1048576 events before filtering
+2025-10-20 15:45:52,375 INFO Row group 57: Found 1048576 BENIGN events to skip
+2025-10-20 15:45:52,688 INFO Row group 57: 0 events after filtering out BENIGN
+2025-10-20 15:45:53,560 INFO Processing row group 58/66
+2025-10-20 15:45:57,447 INFO Row group 58: 1048576 events before filtering
+2025-10-20 15:45:58,909 INFO Row group 58: Found 587680 BENIGN events to skip
+2025-10-20 15:45:59,182 INFO Row group 58: 460896 events after filtering out BENIGN
+2025-10-20 15:46:06,173 INFO Processed 2800000 events - Mapped: 290125, Unknown: 2509875
+2025-10-20 15:46:11,037 INFO Processed 2900000 events - Mapped: 290465, Unknown: 2609535
+2025-10-20 15:46:15,893 INFO Processed 3000000 events - Mapped: 290635, Unknown: 2709365
+2025-10-20 15:46:20,748 INFO Processed 3100000 events - Mapped: 290805, Unknown: 2809195
+2025-10-20 15:46:24,685 INFO Processing row group 59/66
+2025-10-20 15:46:28,499 INFO Row group 59: 671137 events before filtering
+2025-10-20 15:46:29,576 INFO Row group 59: Found 47839 BENIGN events to skip
+2025-10-20 15:46:29,749 INFO Row group 59: 623298 events after filtering out BENIGN
+2025-10-20 15:46:34,152 INFO Processed 3200000 events - Mapped: 290805, Unknown: 2909195
+2025-10-20 15:46:39,269 INFO Processed 3300000 events - Mapped: 290985, Unknown: 3009015
+2025-10-20 15:46:44,372 INFO Processed 3400000 events - Mapped: 291165, Unknown: 3108835
+2025-10-20 15:46:49,390 INFO Processed 3500000 events - Mapped: 291335, Unknown: 3208665
+2025-10-20 15:46:54,544 INFO Processed 3600000 events - Mapped: 291675, Unknown: 3308325
+2025-10-20 15:46:59,579 INFO Processed 3700000 events - Mapped: 291675, Unknown: 3408325
+2025-10-20 15:47:05,751 INFO Processing row group 60/66
+2025-10-20 15:47:10,118 INFO Row group 60: 1048576 events before filtering
+2025-10-20 15:47:11,492 INFO Row group 60: Found 1048478 BENIGN events to skip
+2025-10-20 15:47:11,792 INFO Row group 60: 98 events after filtering out BENIGN
+2025-10-20 15:47:13,977 INFO Processing row group 61/66
+2025-10-20 15:47:18,346 INFO Row group 61: 1048576 events before filtering
+2025-10-20 15:47:19,699 INFO Row group 61: Found 1048576 BENIGN events to skip
+2025-10-20 15:47:20,029 INFO Row group 61: 0 events after filtering out BENIGN
+2025-10-20 15:47:21,014 INFO Processing row group 62/66
+2025-10-20 15:47:25,605 INFO Row group 62: 1048576 events before filtering
+2025-10-20 15:47:27,036 INFO Row group 62: Found 1048576 BENIGN events to skip
+2025-10-20 15:47:27,367 INFO Row group 62: 0 events after filtering out BENIGN
+2025-10-20 15:47:28,328 INFO Processing row group 63/66
+2025-10-20 15:47:32,736 INFO Row group 63: 1048576 events before filtering
+2025-10-20 15:47:34,147 INFO Row group 63: Found 1048576 BENIGN events to skip
+2025-10-20 15:47:34,461 INFO Row group 63: 0 events after filtering out BENIGN
+2025-10-20 15:47:35,442 INFO Processing row group 64/66
+2025-10-20 15:47:39,811 INFO Row group 64: 1048576 events before filtering
+2025-10-20 15:47:41,177 INFO Row group 64: Found 1048576 BENIGN events to skip
+2025-10-20 15:47:41,509 INFO Row group 64: 0 events after filtering out BENIGN
+2025-10-20 15:47:42,462 INFO Processing row group 65/66
+2025-10-20 15:47:46,776 INFO Row group 65: 1048576 events before filtering
+2025-10-20 15:47:48,094 INFO Row group 65: Found 1048576 BENIGN events to skip
+2025-10-20 15:47:48,408 INFO Row group 65: 0 events after filtering out BENIGN
+2025-10-20 15:47:49,338 INFO Processing row group 66/66
+2025-10-20 15:47:53,330 INFO Row group 66: 277270 events before filtering
+2025-10-20 15:47:53,748 INFO Row group 66: Found 227524 BENIGN events to skip
+2025-10-20 15:47:53,832 INFO Row group 66: 49746 events after filtering out BENIGN
+2025-10-20 15:47:56,875 INFO Processed 3800000 events - Mapped: 291855, Unknown: 3508145
+2025-10-20 15:48:02,014 INFO Unknown labels statistics saved to: logs\unknown_labels_stats.json
+2025-10-20 15:48:02,014 INFO [OK] mapping complete: {'events_total': 3841659, 'events_mapped': 291855, 'events_unknown': 3549804, 'mapped_ratio': 0.075971, 'unknown_ratio': 0.924029, 'rules_count': 24}

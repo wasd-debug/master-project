@@ -1,0 +1,134 @@
+2025-10-20 18:18:31,567 INFO 2025-10-20 18:18:31.567608 - Started
+2025-10-20 18:18:31,574 INFO Processing row group 1/66
+2025-10-20 18:18:37,201 INFO Row group 1: 0 non-Benign events
+2025-10-20 18:18:38,117 INFO Processing row group 2/66
+2025-10-20 18:18:43,753 INFO Row group 2: 0 non-Benign events
+2025-10-20 18:18:44,674 INFO Processing row group 3/66
+2025-10-20 18:18:50,309 INFO Row group 3: 0 non-Benign events
+2025-10-20 18:18:51,239 INFO Processing row group 4/66
+2025-10-20 18:18:56,769 INFO Row group 4: 0 non-Benign events
+2025-10-20 18:18:57,700 INFO Processing row group 5/66
+2025-10-20 18:19:03,225 INFO Row group 5: 0 non-Benign events
+2025-10-20 18:19:04,141 INFO Processing row group 6/66
+2025-10-20 18:19:09,790 INFO Row group 6: 134474 non-Benign events
+2025-10-20 18:19:21,245 INFO Processing row group 7/66
+2025-10-20 18:19:25,636 INFO Row group 7: 8709 non-Benign events
+2025-10-20 18:19:28,438 INFO Processing row group 8/66
+2025-10-20 18:19:33,764 INFO Row group 8: 105520 non-Benign events
+2025-10-20 18:19:52,428 INFO Processing row group 9/66
+2025-10-20 18:19:57,711 INFO Row group 9: 0 non-Benign events
+2025-10-20 18:19:58,549 INFO Processing row group 10/66
+2025-10-20 18:20:04,072 INFO Row group 10: 0 non-Benign events
+2025-10-20 18:20:04,906 INFO Processing row group 11/66
+2025-10-20 18:20:10,252 INFO Row group 11: 0 non-Benign events
+2025-10-20 18:20:11,099 INFO Processing row group 12/66
+2025-10-20 18:20:16,634 INFO Row group 12: 0 non-Benign events
+2025-10-20 18:20:17,464 INFO Processing row group 13/66
+2025-10-20 18:20:22,688 INFO Row group 13: 763675 non-Benign events
+2025-10-20 18:21:08,707 INFO Processing row group 14/66
+2025-10-20 18:21:14,088 INFO Row group 14: 1039571 non-Benign events
+2025-10-20 18:22:14,861 INFO Processing row group 15/66
+2025-10-20 18:22:18,644 INFO Row group 15: 0 non-Benign events
+2025-10-20 18:22:19,467 INFO Processing row group 16/66
+2025-10-20 18:22:24,979 INFO Row group 16: 0 non-Benign events
+2025-10-20 18:22:25,864 INFO Processing row group 17/66
+2025-10-20 18:22:31,261 INFO Row group 17: 0 non-Benign events
+2025-10-20 18:22:32,184 INFO Processing row group 18/66
+2025-10-20 18:22:37,715 INFO Row group 18: 0 non-Benign events
+2025-10-20 18:22:38,611 INFO Processing row group 19/66
+2025-10-20 18:22:44,023 INFO Row group 19: 0 non-Benign events
+2025-10-20 18:22:44,919 INFO Processing row group 20/66
+2025-10-20 18:22:50,401 INFO Row group 20: 0 non-Benign events
+2025-10-20 18:22:51,313 INFO Processing row group 21/66
+2025-10-20 18:22:56,216 INFO Row group 21: 230 non-Benign events
+2025-10-20 18:22:58,185 INFO Processing row group 22/66
+2025-10-20 18:23:03,839 INFO Row group 22: 212 non-Benign events
+2025-10-20 18:23:05,954 INFO Processing row group 23/66
+2025-10-20 18:23:11,592 INFO Row group 23: 0 non-Benign events
+2025-10-20 18:23:12,519 INFO Processing row group 24/66
+2025-10-20 18:23:18,164 INFO Row group 24: 0 non-Benign events
+2025-10-20 18:23:19,082 INFO Processing row group 25/66
+2025-10-20 18:23:24,694 INFO Row group 25: 0 non-Benign events
+2025-10-20 18:23:25,624 INFO Processing row group 26/66
+2025-10-20 18:23:31,322 INFO Row group 26: 0 non-Benign events
+2025-10-20 18:23:32,264 INFO Processing row group 27/66
+2025-10-20 18:23:37,897 INFO Row group 27: 0 non-Benign events
+2025-10-20 18:23:38,839 INFO Processing row group 28/66
+2025-10-20 18:23:43,258 INFO Row group 28: 39635 non-Benign events
+2025-10-20 18:23:51,856 INFO Processing row group 29/66
+2025-10-20 18:23:56,829 INFO Row group 29: 0 non-Benign events
+2025-10-20 18:23:57,576 INFO Processing row group 30/66
+2025-10-20 18:24:02,467 INFO Row group 30: 0 non-Benign events
+2025-10-20 18:24:03,227 INFO Processing row group 31/66
+2025-10-20 18:24:08,177 INFO Row group 31: 0 non-Benign events
+2025-10-20 18:24:08,923 INFO Processing row group 32/66
+2025-10-20 18:24:13,804 INFO Row group 32: 0 non-Benign events
+2025-10-20 18:24:14,544 INFO Processing row group 33/66
+2025-10-20 18:24:19,476 INFO Row group 33: 0 non-Benign events
+2025-10-20 18:24:20,229 INFO Processing row group 34/66
+2025-10-20 18:24:23,827 INFO Row group 34: 37631 non-Benign events
+2025-10-20 18:24:28,753 INFO Processing row group 35/66
+2025-10-20 18:24:34,076 INFO Row group 35: 0 non-Benign events
+2025-10-20 18:24:34,920 INFO Processing row group 36/66
+2025-10-20 18:24:40,312 INFO Row group 36: 0 non-Benign events
+2025-10-20 18:24:41,160 INFO Processing row group 37/66
+2025-10-20 18:24:46,479 INFO Row group 37: 0 non-Benign events
+2025-10-20 18:24:47,330 INFO Processing row group 38/66
+2025-10-20 18:24:52,613 INFO Row group 38: 0 non-Benign events
+2025-10-20 18:24:53,464 INFO Processing row group 39/66
+2025-10-20 18:24:58,778 INFO Row group 39: 0 non-Benign events
+2025-10-20 18:24:59,624 INFO Processing row group 40/66
+2025-10-20 18:25:04,590 INFO Row group 40: 208 non-Benign events
+2025-10-20 18:25:06,489 INFO Processing row group 41/66
+2025-10-20 18:25:11,683 INFO Row group 41: 0 non-Benign events
+2025-10-20 18:25:12,511 INFO Processing row group 42/66
+2025-10-20 18:25:17,712 INFO Row group 42: 0 non-Benign events
+2025-10-20 18:25:18,550 INFO Processing row group 43/66
+2025-10-20 18:25:23,768 INFO Row group 43: 0 non-Benign events
+2025-10-20 18:25:24,597 INFO Processing row group 44/66
+2025-10-20 18:25:29,873 INFO Row group 44: 0 non-Benign events
+2025-10-20 18:25:30,711 INFO Processing row group 45/66
+2025-10-20 18:25:35,912 INFO Row group 45: 0 non-Benign events
+2025-10-20 18:25:36,756 INFO Processing row group 46/66
+2025-10-20 18:25:41,903 INFO Row group 46: 290205 non-Benign events
+2025-10-20 18:26:07,792 INFO Processing row group 47/66
+2025-10-20 18:26:12,878 INFO Row group 47: 94227 non-Benign events
+2025-10-20 18:26:22,508 INFO Processing row group 48/66
+2025-10-20 18:26:27,643 INFO Row group 48: 0 non-Benign events
+2025-10-20 18:26:28,426 INFO Processing row group 49/66
+2025-10-20 18:26:33,473 INFO Row group 49: 0 non-Benign events
+2025-10-20 18:26:34,259 INFO Processing row group 50/66
+2025-10-20 18:26:39,276 INFO Row group 50: 0 non-Benign events
+2025-10-20 18:26:40,062 INFO Processing row group 51/66
+2025-10-20 18:26:45,087 INFO Row group 51: 0 non-Benign events
+2025-10-20 18:26:45,857 INFO Processing row group 52/66
+2025-10-20 18:26:50,508 INFO Row group 52: 193324 non-Benign events
+2025-10-20 18:27:22,488 INFO Processing row group 53/66
+2025-10-20 18:27:27,916 INFO Row group 53: 0 non-Benign events
+2025-10-20 18:27:28,767 INFO Processing row group 54/66
+2025-10-20 18:27:34,162 INFO Row group 54: 0 non-Benign events
+2025-10-20 18:27:35,013 INFO Processing row group 55/66
+2025-10-20 18:27:40,300 INFO Row group 55: 0 non-Benign events
+2025-10-20 18:27:41,154 INFO Processing row group 56/66
+2025-10-20 18:27:46,485 INFO Row group 56: 0 non-Benign events
+2025-10-20 18:27:47,353 INFO Processing row group 57/66
+2025-10-20 18:27:52,653 INFO Row group 57: 0 non-Benign events
+2025-10-20 18:27:53,515 INFO Processing row group 58/66
+2025-10-20 18:27:58,952 INFO Row group 58: 460896 non-Benign events
+2025-10-20 18:28:27,192 INFO Processing row group 59/66
+2025-10-20 18:28:32,056 INFO Row group 59: 623298 non-Benign events
+2025-10-20 18:29:09,614 INFO Processing row group 60/66
+2025-10-20 18:29:15,230 INFO Row group 60: 98 non-Benign events
+2025-10-20 18:29:17,318 INFO Processing row group 61/66
+2025-10-20 18:29:22,926 INFO Row group 61: 0 non-Benign events
+2025-10-20 18:29:23,856 INFO Processing row group 62/66
+2025-10-20 18:29:29,455 INFO Row group 62: 0 non-Benign events
+2025-10-20 18:29:30,376 INFO Processing row group 63/66
+2025-10-20 18:29:35,945 INFO Row group 63: 0 non-Benign events
+2025-10-20 18:29:36,864 INFO Processing row group 64/66
+2025-10-20 18:29:42,428 INFO Row group 64: 0 non-Benign events
+2025-10-20 18:29:43,353 INFO Processing row group 65/66
+2025-10-20 18:29:48,935 INFO Row group 65: 0 non-Benign events
+2025-10-20 18:29:49,852 INFO Processing row group 66/66
+2025-10-20 18:29:54,309 INFO Row group 66: 49746 non-Benign events
+2025-10-20 18:30:04,605 INFO [OK] mapping complete: {'events_total': 3841659, 'events_mapped': 3841659, 'events_unknown': 0, 'mapped_ratio': 1.0, 'unknown_ratio': 0.0, 'rules_count': 35, 'debug_no_gate': False, 'relax_gate': True, 'relax_decay': 0.85}

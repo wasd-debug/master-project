@@ -1,0 +1,184 @@
+{
+  "coverage": {
+    "events_total": 3841659,
+    "events_mapped": 3841659,
+    "events_unknown": 0,
+    "mapped_ratio": 1.0,
+    "unknown_ratio": 0.0,
+    "rules_count": 24,
+    "debug_no_gate": true,
+    "relax_gate": false,
+    "relax_decay": 0.85
+  },
+  "by_label": {
+    "botnet ares": {
+      "regex_hits": 142921,
+      "gated_out": 0,
+      "mapped_strict": 142921,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "botnet ares attempted": {
+      "regex_hits": 262,
+      "gated_out": 0,
+      "mapped_strict": 262,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "ftp bruteforce attempted": {
+      "regex_hits": 298874,
+      "gated_out": 0,
+      "mapped_strict": 298874,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "dos hulk": {
+      "regex_hits": 1803160,
+      "gated_out": 0,
+      "mapped_strict": 1803160,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "dos hulk attempted": {
+      "regex_hits": 86,
+      "gated_out": 0,
+      "mapped_strict": 86,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "web attack sql": {
+      "regex_hits": 39,
+      "gated_out": 0,
+      "mapped_strict": 39,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "web attack sql attempted": {
+      "regex_hits": 14,
+      "gated_out": 0,
+      "mapped_strict": 14,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "web attack brute force attempted": {
+      "regex_hits": 137,
+      "gated_out": 0,
+      "mapped_strict": 137,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "web attack brute force": {
+      "regex_hits": 131,
+      "gated_out": 0,
+      "mapped_strict": 131,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "web attack xss": {
+      "regex_hits": 113,
+      "gated_out": 0,
+      "mapped_strict": 113,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "web attack xss attempted": {
+      "regex_hits": 4,
+      "gated_out": 0,
+      "mapped_strict": 4,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "infiltration dropbox download attempted": {
+      "regex_hits": 28,
+      "gated_out": 0,
+      "mapped_strict": 28,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "infiltration communication victim attacker": {
+      "regex_hits": 204,
+      "gated_out": 0,
+      "mapped_strict": 204,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "infiltration dropbox download": {
+      "regex_hits": 85,
+      "gated_out": 0,
+      "mapped_strict": 85,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "infiltration nmap portscan": {
+      "regex_hits": 89374,
+      "gated_out": 0,
+      "mapped_strict": 89374,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "dos slowloris": {
+      "regex_hits": 8490,
+      "gated_out": 0,
+      "mapped_strict": 8490,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "dos slowloris attempted": {
+      "regex_hits": 2280,
+      "gated_out": 0,
+      "mapped_strict": 2280,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "dos goldeneye": {
+      "regex_hits": 22560,
+      "gated_out": 0,
+      "mapped_strict": 22560,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "dos goldeneye attempted": {
+      "regex_hits": 4301,
+      "gated_out": 0,
+      "mapped_strict": 4301,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "ddos loic udp attempted": {
+      "regex_hits": 251,
+      "gated_out": 0,
+      "mapped_strict": 251,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "ddos loic http": {
+      "regex_hits": 289328,
+      "gated_out": 0,
+      "mapped_strict": 289328,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "ddos loic udp": {
+      "regex_hits": 2527,
+      "gated_out": 0,
+      "mapped_strict": 2527,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "ssh bruteforce": {
+      "regex_hits": 94197,
+      "gated_out": 0,
+      "mapped_strict": 94197,
+      "mapped_relax": 0,
+      "unknown": 0
+    },
+    "ddos hoic": {
+      "regex_hits": 1082293,
+      "gated_out": 0,
+      "mapped_strict": 1082293,
+      "mapped_relax": 0,
+      "unknown": 0
+    }
+  },
+  "gate_block_top": []
+}

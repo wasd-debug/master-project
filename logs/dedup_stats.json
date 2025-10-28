@@ -1,0 +1,91 @@
+{
+  "input_events": 3841659,
+  "output_events": 952929,
+  "merged_events": 2913542,
+  "reduction_ratio": 0.751949,
+  "group_by": "technique",
+  "fuse_window_ms": 0,
+  "adj_max_gap_ms": 600000,
+  "conf_reduce": "max",
+  "diagnostics": {
+    "merged_by_adj": 2913542,
+    "merged_by_time": 0,
+    "time_bridge_share_pct": 0.0,
+    "candidate_time_bridges": 0,
+    "blocked_by_window": 0,
+    "blocked_adjacent_by_cap": 195023,
+    "gap_ms_bridged_quantiles": {
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p95": null,
+      "p99": null
+    },
+    "gap_ms_adjacent_quantiles": {
+      "p50": 4614.0,
+      "p75": 425375.0,
+      "p90": 513588.0,
+      "p95": 637485.0,
+      "p99": 816002.0
+    },
+    "gap_ms_blocked_quantiles": {
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "p95": null,
+      "p99": null
+    },
+    "gap_ms_blocked_adjacent_quantiles": {
+      "p50": 680770.0,
+      "p75": 815183.0,
+      "p90": 816345.0,
+      "p95": 816727.0,
+      "p99": 817551.0
+    },
+    "run_length_quantiles": {
+      "p50": 1.0,
+      "p75": 2.0,
+      "p90": 6.0,
+      "p95": 13.0,
+      "p99": 60.0
+    },
+    "top_techniques_by_runs": [
+      {
+        "technique_id": "T1498",
+        "runs": 641440,
+        "events": 3240086,
+        "avg_len": 5.051
+      },
+      {
+        "technique_id": "T1071",
+        "runs": 143019,
+        "events": 143389,
+        "avg_len": 1.003
+      },
+      {
+        "technique_id": "T1110",
+        "runs": 122732,
+        "events": 393339,
+        "avg_len": 3.205
+      },
+      {
+        "technique_id": "T1046",
+        "runs": 45491,
+        "events": 89374,
+        "avg_len": 1.965
+      },
+      {
+        "technique_id": "T1190",
+        "runs": 170,
+        "events": 170,
+        "avg_len": 1.0
+      },
+      {
+        "technique_id": "T1567.002",
+        "runs": 77,
+        "events": 113,
+        "avg_len": 1.468
+      }
+    ]
+  }
+}

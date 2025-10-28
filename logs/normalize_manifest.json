@@ -1,0 +1,52 @@
+[
+  {
+    "source": "data\\raw\\csv\\Friday-02-03-2018.csv",
+    "out": "data\\interim\\Friday-02-03-2018.parquet",
+    "log": "logs\\Friday-02-03-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Friday-16-02-2018.csv",
+    "out": "data\\interim\\Friday-16-02-2018.parquet",
+    "log": "logs\\Friday-16-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Friday-23-02-2018.csv",
+    "out": "data\\interim\\Friday-23-02-2018.parquet",
+    "log": "logs\\Friday-23-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Thursday-01-03-2018.csv",
+    "out": "data\\interim\\Thursday-01-03-2018.parquet",
+    "log": "logs\\Thursday-01-03-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Thursday-15-02-2018.csv",
+    "out": "data\\interim\\Thursday-15-02-2018.parquet",
+    "log": "logs\\Thursday-15-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Thursday-22-02-2018.csv",
+    "out": "data\\interim\\Thursday-22-02-2018.parquet",
+    "log": "logs\\Thursday-22-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Tuesday-20-02-2018.csv",
+    "out": "data\\interim\\Tuesday-20-02-2018.parquet",
+    "log": "logs\\Tuesday-20-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Wednesday-14-02-2018.csv",
+    "out": "data\\interim\\Wednesday-14-02-2018.parquet",
+    "log": "logs\\Wednesday-14-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Wednesday-21-02-2018.csv",
+    "out": "data\\interim\\Wednesday-21-02-2018.parquet",
+    "log": "logs\\Wednesday-21-02-2018_normalize_log.json"
+  },
+  {
+    "source": "data\\raw\\csv\\Wednesday-28-02-2018.csv",
+    "out": "data\\interim\\Wednesday-28-02-2018.parquet",
+    "log": "logs\\Wednesday-28-02-2018_normalize_log.json"
+  }
+]

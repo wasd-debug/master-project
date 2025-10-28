@@ -1,0 +1,36 @@
+rule_id,label_regex,any_port_in,protocol_in,technique_id,tactic,confidence,source,notes
+100,(?=.*\bdos\b)(?=.*\bhulk\b)(?!.*\battempted\b),,,T1498,Impact,0.86,policy,DoS Hulk
+101,(?=.*\bdos\b)(?=.*\bhulk\b)(?=.*\battempted\b),,,T1498,Impact,0.75,policy,DoS Hulk - Attempted
+110,(?=.*\bddos\b)(?=.*\bhoic\b),,,T1498,Impact,0.88,policy,DDoS-HOIC
+120,(?=.*\bddos\b)(?=.*\bloic\b)(?=.*\bhttp\b),,tcp;6,T1498,Impact,0.88,policy,DDoS-LOIC-HTTP
+121,(?=.*\bddos\b)(?=.*\bloic\b)(?=.*\budp\b),,udp;17,T1498,Impact,0.88,policy,DDoS-LOIC-UDP
+122,(?=.*\bddos\b)(?=.*\bloic\b)(?=.*\budp\b)(?=.*\battempted\b),,udp;17,T1498,Impact,0.80,policy,DDoS-LOIC-UDP - Attempted
+130,(?=.*\bdos\b)(?=.*\bgolden\s*eye\b)(?!.*\battempted\b),,,T1498,Impact,0.86,policy,DoS GoldenEye
+131,(?=.*\bdos\b)(?=.*\bgolden\s*eye\b)(?=.*\battempted\b),,,T1498,Impact,0.78,policy,DoS GoldenEye - Attempted
+140,(?=.*\bdos\b)(?=.*\bslowloris\b)(?!.*\battempted\b),,,T1498,Impact,0.86,policy,DoS Slowloris
+141,(?=.*\bdos\b)(?=.*\bslowloris\b)(?=.*\battempted\b),,,T1498,Impact,0.78,policy,DoS Slowloris - Attempted
+150,(?i)(apache2|rudy|sockstress|slowhttp|slowhttptest),,,T1498,Impact,0.85,policy,DoS 工具/方法
+1201,(?i)(?=.*\bddos\b)(?=.*\bloic\b)(?=.*\bhttp\b),,,T1498,Impact,0.82,policy,DDoS LOIC HTTP（无门控兜底）
+1211,(?i)(?=.*\bddos\b)(?=.*\bloic\b)(?=.*\budp\b),,,T1498,Impact,0.82,policy,DDoS LOIC UDP（无门控兜底）
+200,(?=.*\bbotnet\b)(?=.*\bares\b)(?!.*\battempted\b),,,T1071,Command and Control,0.70,policy,Botnet Ares
+201,(?=.*\bbotnet\b)(?=.*\bares\b)(?=.*\battempted\b),,,T1071,Command and Control,0.65,policy,Botnet Ares - Attempted
+205,(?i)\bbot\b,,,T1071,Command and Control,0.60,policy,Bot（泛化兜底，低置信）
+300,(?=.*\binfiltration\b)(?=.*\bnmap\b)(?=.*\bportscan\b),,,T1046,Discovery,0.90,policy,Infiltration - NMAP Portscan → 发现
+310,(?=.*\binfiltration\b)(?=.*\bcommunication\b)(?=.*\b(victim|attacker)\b),,,T1071,Command and Control,0.70,policy,Infiltration - Communication Victim Attacker → C2
+320,(?=.*\binfiltration\b)(?=.*\bdropbox\b)(?=.*\bdownload\b)(?!.*\battempted\b),,,T1567.002,Exfiltration,0.80,policy,Infiltration - Dropbox Download → 外传到云存储
+321,(?=.*\binfiltration\b)(?=.*\bdropbox\b)(?=.*\bdownload\b)(?=.*\battempted\b),,,T1567.002,Exfiltration,0.75,policy,Infiltration - Dropbox Download - Attempted
+329,(?=.*\binfiltration\b),,,T1190,Initial Access,0.50,policy,其它 infiltration 兜底
+400,(?=.*\bweb\b)(?=.*\battack\b)(?=.*\bxss\b)(?!.*\battempted\b),,,T1190,Initial Access,0.68,policy,Web Attack - XSS
+401,(?=.*\bweb\b)(?=.*\battack\b)(?=.*\bxss\b)(?=.*\battempted\b),,,T1190,Initial Access,0.65,policy,Web Attack - XSS - Attempted
+410,(?=.*\bweb\b)(?=.*\battack\b)(?=.*\bsql\b)(?!.*\battempted\b),,,T1190,Initial Access,0.72,policy,Web Attack - SQL
+411,(?=.*\bweb\b)(?=.*\battack\b)(?=.*\bsql\b)(?=.*\battempted\b),,,T1190,Initial Access,0.68,policy,Web Attack - SQL - Attempted
+420,(?i)(?=.*\bweb\b)(?=.*\battack\b)(?=.*\bbrute(?:\s*|-|_)?force\b)(?!.*\battempted\b),,,T1110,Credential Access,0.72,policy,Web Attack - Brute Force
+421,(?i)(?=.*\bweb\b)(?=.*\battack\b)(?=.*\bbrute(?:\s*|-|_)?force\b)(?=.*\battempted\b),,,T1110,Credential Access,0.68,policy,Web Attack - Brute Force - Attempted
+4022,(?i)(?=.*\bbrute(?:\s*|-|_)?force\b)(?=.*\bweb\b)(?!.*\battempted\b),,,T1110,Credential Access,0.70,policy,Web Brute Force（无“attack”别名）
+4023,(?i)(?=.*\bbrute(?:\s*|-|_)?force\b)(?=.*\bweb\b)(?=.*\battempted\b),,,T1110,Credential Access,0.66,policy,Web Brute Force - Attempted（别名）
+620,(?i)(?=.*\bssh\b)(?=.*\bbrute(?:\s*|-|_)?force\b)(?!.*\battempted\b),,,T1110,Credential Access,0.74,policy,SSH 暴破（严格）
+6201,(?i)(?=.*\bssh\b)(?=.*\bbrute(?:\s*|-|_)?force\b)(?=.*\battempted\b),,,T1110,Credential Access,0.70,policy,SSH 暴破（attempted）
+621,(?i)(?=.*\bftp\b)(?=.*\bbrute(?:\s*|-|_)?force\b)(?!.*\battempted\b),,,T1110,Credential Access,0.74,policy,FTP 暴破（严格）
+6211,(?i)(?=.*\bftp\b)(?=.*\bbrute(?:\s*|-|_)?force\b)(?=.*\battempted\b),,,T1110,Credential Access,0.70,policy,FTP 暴破（attempted）
+900,(?i)\bbenign\b,,,NONE,NONE,1.0,policy,正常流量—跳过
+999,.*,,,UNKNOWN,UNKNOWN,0.20,policy,兜底 UNKNOWN

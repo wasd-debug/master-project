@@ -1,0 +1,11 @@
+{
+  "events_total": 3841659,
+  "events_mapped": 3841659,
+  "events_unknown": 0,
+  "mapped_ratio": 1.0,
+  "unknown_ratio": 0.0,
+  "rules_count": 35,
+  "debug_no_gate": false,
+  "relax_gate": true,
+  "relax_decay": 0.85
+}
