@@ -689,7 +689,7 @@ def main():
 if __name__ == "__main__":
     main()
 
-# (master) PS C:\Users\24298\PycharmProjects\masterProject> python .\attck_predict\fuse_eval_grid.py --samples .\data\uem\next_ttp_synth_change_only_v2.parquet --model .\models\gru_synth_v2\model_best.pt --vocab_json .\models\gru_synth_v2\vocab.json --cskg_json .\data\uem\cskg_ngram.json --batch_size 8192 --num_workers 2 --amp --lam 0.7 --tau_m 1.0 --eps 1e-3 --mask_margin 0 --gate none
+# python .\attck_predict\fuse_eval_grid.py --samples .\data\uem\next_ttp_synth_change_only_v2.parquet --model .\models\gru_synth_v2\model_best.pt --vocab_json .\models\gru_synth_v2\vocab.json --cskg_json .\data\uem\cskg_ngram.json --batch_size 8192 --num_workers 2 --amp --lam 0.7 --tau_m 1.0 --eps 1e-3 --mask_margin 0 --gate none
 # [BASELINE][val] {
 #   "top1": 0.6727036916948446,
 #   "top3": 0.9997452406318033,

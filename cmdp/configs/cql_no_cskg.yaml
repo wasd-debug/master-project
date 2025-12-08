@@ -1,0 +1,28 @@
+exp_name: "CQL_Lagrange_no_CSKG"
+data:
+  train: "cmdp/dataset/C_synth/train.jsonl"
+  valid: "cmdp/dataset/C_synth/valid.jsonl"
+
+model:
+  hidden: 128
+  batch_size: 256
+  lr: 3.0e-4
+  epochs: 100
+
+mask:
+  hard_file: ""            # 不用CSKG硬掩码
+  soft_prior_file: ""      # 不用CSKG软先验
+  soft_alpha: 0.0
+  eps: 1.0e-6                 # 给没命中的动作的极小平滑，避免log(0)
+  use_prior_kl: false          # 开启训练期 KL 正则
+
+cql:
+  alpha: 1.0
+
+catalog: "cskg_overlay_pkg/configs/actions_catalog.yaml"
+lagrange:
+  cost_limit: 0.65
+  lr_lambda: 0.01
+  lambda_init: 0.0
+
+out_dir: "cmdp/runs/CQL_no_CSKG"

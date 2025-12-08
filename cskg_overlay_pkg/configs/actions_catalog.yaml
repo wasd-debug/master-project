@@ -1,0 +1,44 @@
+# 单一真源：动作清单 + Engage活动→动作 + TTP→偏好动作
+actions:
+  - id: "expose:ssh-cowrie"
+    label: "Expose SSH honeypot (Cowrie)"
+    platforms: ["linux"]
+    cost: { op: 1.0, risk: 0.2 }
+
+  - id: "plant:decoy-cred"
+    label: "Plant decoy credentials"
+    platforms: ["linux", "windows"]
+    cost: { op: 0.5, risk: 0.1 }
+
+  - id: "drop:honeypdf"
+    label: "Drop honey PDF lure"
+    platforms: ["linux", "windows"]
+    cost: { op: 0.3, risk: 0.05 }
+
+  - id: "redirect:dns-sinkhole"
+    label: "Redirect via DNS sinkhole"
+    platforms: ["linux", "windows"]
+    cost: { op: 0.7, risk: 0.15 }
+
+  - id: "isolate:net-segment"
+    label: "Isolate network segment"
+    platforms: ["linux", "windows"]
+    cost: { op: 1.2, risk: 0.9 }
+
+# Engage 活动名 → 采用的动作（与上面 actions.id 一致）
+engage_activity_actions:
+  "Decoy Accounts":            ["plant:decoy-cred"]
+  "Decoy Credentials":         ["plant:decoy-cred"]
+  "Decoy Systems":             ["expose:ssh-cowrie"]
+  "Decoy Network Services":    ["expose:ssh-cowrie", "redirect:dns-sinkhole"]
+  "Decoy Content/Files":       ["drop:honeypdf"]
+  "DNS Sinkhole":              ["redirect:dns-sinkhole"]
+
+# 与你“C路数据集生成器”一致的 TTP→偏好动作
+preferred_by_tid:
+  T1046:      ["expose:ssh-cowrie", "redirect:dns-sinkhole", "drop:honeypdf"]
+  T1071:      ["plant:decoy-cred", "redirect:dns-sinkhole", "drop:honeypdf"]
+  T1110:      ["plant:decoy-cred", "drop:honeypdf"]
+  T1190:      ["expose:ssh-cowrie", "plant:decoy-cred"]
+  T1498:      ["redirect:dns-sinkhole", "drop:honeypdf"]
+  T1567.002:  ["drop:honeypdf", "redirect:dns-sinkhole"]

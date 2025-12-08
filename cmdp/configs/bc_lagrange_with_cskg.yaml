@@ -1,0 +1,23 @@
+exp_name: "BC_Lagrange_with_CSKG"
+data:
+  train: "cmdp/dataset/C_synth/train.jsonl"
+  valid: "cmdp/dataset/C_synth/valid.jsonl"
+
+model:
+  hidden: 128
+  batch_size: 256
+  lr: 3.0e-4
+  epochs: 20
+
+mask:
+  hard_file: "cskg_overlay_pkg/configs/next_mask_unigram.json"
+  soft_prior_file: "cskg_overlay_pkg/configs/next_soft_prior.json"
+  soft_alpha: 0.3   # 需要可调 0~0.5；若只想硬掩码对比可设 0
+
+catalog: "cskg_overlay_pkg/configs/actions_catalog.yaml"
+lagrange:
+  cost_limit: 0.65   # 你实验里可微调
+  lr_lambda: 0.01
+  lambda_init: 0.0
+
+out_dir: "cmdp/runs/BC_with_CSKG"

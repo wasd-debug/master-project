@@ -1,0 +1,30 @@
+{
+  "T1046": [
+    "drop:honeypdf",
+    "expose:ssh-cowrie",
+    "redirect:dns-sinkhole"
+  ],
+  "T1071": [
+    "drop:honeypdf",
+    "plant:decoy-cred",
+    "redirect:dns-sinkhole"
+  ],
+  "T1110": [
+    "drop:honeypdf",
+    "plant:decoy-cred"
+  ],
+  "T1190": [
+    "expose:ssh-cowrie",
+    "plant:decoy-cred",
+    "redirect:dns-sinkhole"
+  ],
+  "T1498": [
+    "drop:honeypdf",
+    "expose:ssh-cowrie",
+    "redirect:dns-sinkhole"
+  ],
+  "T1567.002": [
+    "drop:honeypdf",
+    "redirect:dns-sinkhole"
+  ]
+}

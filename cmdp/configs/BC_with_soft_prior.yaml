@@ -1,0 +1,17 @@
+exp_name: "BC_with_soft_prior"
+data:
+  train: "cmdp/dataset/C_synth/train.jsonl"
+  valid: "cmdp/dataset/C_synth/valid.jsonl"
+
+model:
+  hidden: 128
+  batch_size: 256
+  lr: 3.0e-4
+  epochs: 20
+
+mask:
+  hard_file: "cskg_overlay_pkg/configs/next_mask_unigram.json"        # 可留空
+  soft_prior_file: "cskg_overlay_pkg/configs/next_soft_prior.json"    # 可留空
+  soft_alpha: 0.3
+
+out_dir: "cmdp/runs/BC_with_soft_prior"

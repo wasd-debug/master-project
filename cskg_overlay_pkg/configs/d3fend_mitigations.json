@@ -1,0 +1,130 @@
+{
+  "M1016": {
+    "mitigation": "Vulnerability Scanning",
+    "d3fend": [],
+    "comment": "Future D3FEND releases will model the scanning and inventory domains."
+  },
+  "M1018": {
+    "mitigation": "User Account Management",
+    "d3fend": [
+      "D3-LFP Local File Permissions",
+      "D3-SCF System Call Filtering",
+      "D3-SCP System Configuration Permissions"
+    ],
+    "comment": ""
+  },
+  "M1021": {
+    "mitigation": "Restrict Web-Based Content",
+    "d3fend": [
+      "D3-DNSAL DNS Allowlisting",
+      "D3-DNSDL DNS Denylisting",
+      "D3-FA File Analysis",
+      "D3-ITF Inbound Traffic Filtering",
+      "D3-NTA Network Traffic Analysis",
+      "D3-OTF Outbound Traffic Filtering",
+      "D3-UA URL Analysis"
+    ],
+    "comment": "M1021 scope is broad touches on an wide variety of techniques in d3fend."
+  },
+  "M1026": {
+    "mitigation": "Privileged Account Management",
+    "d3fend": [
+      "D3-DAM Domain Account Monitoring",
+      "D3-LAM Local Account Monitoring",
+      "D3-SPP Strong Password Policy"
+    ],
+    "comment": ""
+  },
+  "M1027": {
+    "mitigation": "Password Policies",
+    "d3fend": [
+      "D3-OTP One-time Password",
+      "D3-SPP Strong Password Policy"
+    ],
+    "comment": ""
+  },
+  "M1030": {
+    "mitigation": "Network Segmentation",
+    "d3fend": [
+      "D3-BDI Broadcast Domain Isolation",
+      "D3-ET Encrypted Tunnels",
+      "D3-ISVA Inbound Session Volume Analysis",
+      "D3-ITF Inbound Traffic Filtering"
+    ],
+    "comment": ""
+  },
+  "M1031": {
+    "mitigation": "Network Intrusion Prevention",
+    "d3fend": [
+      "D3-ITF Inbound Traffic Filtering",
+      "D3-NTA Network Traffic Analysis",
+      "D3-OTF Outbound Traffic Filtering"
+    ],
+    "comment": ""
+  },
+  "M1032": {
+    "mitigation": "Multi-factor Authentication",
+    "d3fend": [
+      "D3-MFA Multi-factor Authentication"
+    ],
+    "comment": ""
+  },
+  "M1035": {
+    "mitigation": "Limit Access to Resource Over Network",
+    "d3fend": [
+      "D3-NI Network Isolation"
+    ],
+    "comment": ""
+  },
+  "M1036": {
+    "mitigation": "Account Use Policies",
+    "d3fend": [
+      "D3-AL Account Locking",
+      "D3-ANCI Authentication Cache Invalidation",
+      "D3-ANET Authentication Event Thresholding"
+    ],
+    "comment": "D3-AZET may be related (is potentially related though not called out in ATT&CK definition.)"
+  },
+  "M1037": {
+    "mitigation": "Filter Network Traffic",
+    "d3fend": [
+      "D3-NI Network Isolation"
+    ],
+    "comment": ""
+  },
+  "M1042": {
+    "mitigation": "Disable or Remove Feature or Program",
+    "d3fend": [
+      "D3-ACH Application Configuration Hardening",
+      "D3-EDL Executable Denylisting",
+      "D3-SCF System Call Filtering"
+    ],
+    "comment": ""
+  },
+  "M1048": {
+    "mitigation": "Application Isolation and Sandboxing",
+    "d3fend": [
+      "D3-DA Dynamic Analysis",
+      "D3-HBPI Hardware-based Process Isolation",
+      "D3-SCF System Call Filtering"
+    ],
+    "comment": "Sandboxing is often used to describe a detection environment which includes some forms of analysis (see D3-DA.) Many forms of isolation (e.g. quarantining) are more static in nature and simply limit software's access to system resources."
+  },
+  "M1050": {
+    "mitigation": "Exploit Protection",
+    "d3fend": [
+      "D3-SSC Shadow Stack Comparisons",
+      "D3-AH Application Hardening",
+      "D3-EHPV Exception Handler Pointer Validation",
+      "D3-ITF Inbound Traffic Filtering"
+    ],
+    "comment": ""
+  },
+  "M1051": {
+    "mitigation": "Update Software",
+    "d3fend": [
+      "D3-SU Software Update"
+    ],
+    "comment": ""
+  }
+}

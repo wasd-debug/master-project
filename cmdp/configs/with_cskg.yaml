@@ -1,0 +1,31 @@
+exp_name: "A_cmdp_cskg_cql"
+data:
+  train: "cmdp/dataset/C_synth/train.jsonl"
+  valid: "cmdp/dataset/C_synth/valid.jsonl"
+  test:  "cmdp/dataset/C_synth/test.jsonl"
+
+algo: "cql_lagrange"
+gamma: 0.99
+model:
+  hidden: 128
+  epochs: 30
+  batch_size: 256
+  policy_lr: 3.0e-4
+  q_lr: 3.0e-4
+  lagrangian_lr: 1.0e-3
+  alpha_cql: 1.0         # CQL保守项权重
+  tau: 0.005             # 目标网络软更新
+  target_update_interval: 1
+mask:
+  hard_file: "cskg_overlay_pkg/configs/next_mask_unigram.json"   # 有就填；没有就置空
+  soft_prior_file: "cskg_overlay_pkg/configs/next_soft_prior.json"
+  soft_alpha: 0.3
+cost:
+  limit: 1.0             # 允许的平均成本上限（按你的尺度调）
+  clip_lambda_min: 0.0
+  clip_lambda_max: 1e6
+eval:
+  max_len: 6
+  episodes: 500
+  seeds: [2025,2026,2027,2028,2029]
+out_dir: "cmdp/runs/A_cmdp_cskg_cql"

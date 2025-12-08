@@ -1,0 +1,30 @@
+{
+  "T1046": {
+    "drop:honeypdf": 0.08656015105617121,
+    "expose:ssh-cowrie": 0.5215253732122266,
+    "redirect:dns-sinkhole": 0.3919144757316022
+  },
+  "T1071": {
+    "drop:honeypdf": 0.2544772236277277,
+    "plant:decoy-cred": 0.46940044684151855,
+    "redirect:dns-sinkhole": 0.2761223295307537
+  },
+  "T1110": {
+    "drop:honeypdf": 0.14740483644437657,
+    "plant:decoy-cred": 0.8525951635556235
+  },
+  "T1190": {
+    "expose:ssh-cowrie": 0.6775561518783906,
+    "plant:decoy-cred": 0.1351313856722245,
+    "redirect:dns-sinkhole": 0.1873124624493849
+  },
+  "T1498": {
+    "drop:honeypdf": 0.1368363226120008,
+    "expose:ssh-cowrie": 0.1484752294347593,
+    "redirect:dns-sinkhole": 0.7146884479532398
+  },
+  "T1567.002": {
+    "drop:honeypdf": 0.887076887036439,
+    "redirect:dns-sinkhole": 0.11292311296356097
+  }
+}

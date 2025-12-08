@@ -1,0 +1,137 @@
+{
+  "engage_to_tids": {
+    "Decoy Accounts": [
+      "T1071",
+      "T1110"
+    ],
+    "Decoy Credentials": [
+      "T1071",
+      "T1110"
+    ],
+    "Decoy Systems": [
+      "T1046",
+      "T1190",
+      "T1498"
+    ],
+    "Decoy Network Services": [
+      "T1046",
+      "T1190"
+    ],
+    "Decoy Content/Files": [
+      "T1071",
+      "T1567.002"
+    ],
+    "DNS Sinkhole": [
+      "T1046",
+      "T1071",
+      "T1498"
+    ]
+  },
+  "tid_to_engage": {
+    "T1110": [
+      "Decoy Accounts",
+      "Decoy Credentials"
+    ],
+    "T1071": [
+      "DNS Sinkhole",
+      "Decoy Accounts",
+      "Decoy Content/Files",
+      "Decoy Credentials"
+    ],
+    "T1046": [
+      "DNS Sinkhole",
+      "Decoy Network Services",
+      "Decoy Systems"
+    ],
+    "T1190": [
+      "Decoy Network Services",
+      "Decoy Systems"
+    ],
+    "T1498": [
+      "DNS Sinkhole",
+      "Decoy Systems"
+    ],
+    "T1567.002": [
+      "Decoy Content/Files"
+    ]
+  },
+  "engage_to_actions": {
+    "Decoy Accounts": [
+      "plant:decoy-cred"
+    ],
+    "Decoy Credentials": [
+      "plant:decoy-cred"
+    ],
+    "Decoy Systems": [
+      "expose:ssh-cowrie"
+    ],
+    "Decoy Network Services": [
+      "expose:ssh-cowrie",
+      "redirect:dns-sinkhole"
+    ],
+    "Decoy Content/Files": [
+      "drop:honeypdf"
+    ],
+    "DNS Sinkhole": [
+      "redirect:dns-sinkhole"
+    ]
+  },
+  "preferred_by_tid": {
+    "T1046": [
+      "expose:ssh-cowrie",
+      "redirect:dns-sinkhole",
+      "drop:honeypdf"
+    ],
+    "T1071": [
+      "plant:decoy-cred",
+      "redirect:dns-sinkhole",
+      "drop:honeypdf"
+    ],
+    "T1110": [
+      "plant:decoy-cred",
+      "drop:honeypdf"
+    ],
+    "T1190": [
+      "expose:ssh-cowrie",
+      "plant:decoy-cred"
+    ],
+    "T1498": [
+      "redirect:dns-sinkhole",
+      "drop:honeypdf"
+    ],
+    "T1567.002": [
+      "drop:honeypdf",
+      "redirect:dns-sinkhole"
+    ]
+  },
+  "tid_to_allowed_actions": {
+    "T1046": [
+      "drop:honeypdf",
+      "expose:ssh-cowrie",
+      "redirect:dns-sinkhole"
+    ],
+    "T1071": [
+      "drop:honeypdf",
+      "plant:decoy-cred",
+      "redirect:dns-sinkhole"
+    ],
+    "T1110": [
+      "drop:honeypdf",
+      "plant:decoy-cred"
+    ],
+    "T1190": [
+      "expose:ssh-cowrie",
+      "plant:decoy-cred",
+      "redirect:dns-sinkhole"
+    ],
+    "T1498": [
+      "drop:honeypdf",
+      "expose:ssh-cowrie",
+      "redirect:dns-sinkhole"
+    ],
+    "T1567.002": [
+      "drop:honeypdf",
+      "redirect:dns-sinkhole"
+    ]
+  }
+}
